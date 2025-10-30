@@ -92,4 +92,5 @@ This repository represents the complete journey through Kafka training, from bas
 ---
 
 **Training Program**: Elsevier Kafka Training  
-**Repository Created**: October 2025
+**Repository Created**: October 2025  
+**Author**: Manish Athoughts
