@@ -1,0 +1,15 @@
+{
+  "event_type": "order_processed",
+  "timestamp": "2025-10-10T18:38:18.400861",
+  "order_id": "ORD3010",
+  "consumer_type": "order",
+  "processing_details": {
+    "status": "validated",
+    "user_id": "CUST310",
+    "product_id": "Smart Speaker",
+    "quantity": 1,
+    "total_amount": 99.99,
+    "processed_at": "2025-10-10T18:38:18.400661",
+    "next_step": "inventory_check"
+  }
+}

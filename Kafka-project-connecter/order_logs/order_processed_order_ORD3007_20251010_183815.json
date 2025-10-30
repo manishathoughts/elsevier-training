@@ -1,0 +1,15 @@
+{
+  "event_type": "order_processed",
+  "timestamp": "2025-10-10T18:38:15.339306",
+  "order_id": "ORD3007",
+  "consumer_type": "order",
+  "processing_details": {
+    "status": "validated",
+    "user_id": "CUST307",
+    "product_id": "USB Hub",
+    "quantity": 3,
+    "total_amount": 15.99,
+    "processed_at": "2025-10-10T18:38:15.339137",
+    "next_step": "inventory_check"
+  }
+}

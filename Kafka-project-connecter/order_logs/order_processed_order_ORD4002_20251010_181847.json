@@ -1,0 +1,15 @@
+{
+  "event_type": "order_processed",
+  "timestamp": "2025-10-10T18:18:47.262081",
+  "order_id": "ORD4002",
+  "consumer_type": "order",
+  "processing_details": {
+    "status": "validated",
+    "user_id": "CUST402",
+    "product_id": "Wireless Keyboard",
+    "quantity": 1,
+    "total_amount": 79.99,
+    "processed_at": "2025-10-10T18:18:47.261915",
+    "next_step": "inventory_check"
+  }
+}

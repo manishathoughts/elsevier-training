@@ -1,0 +1,15 @@
+{
+  "event_type": "order_processed",
+  "timestamp": "2025-10-10T18:37:42.721112",
+  "order_id": "ORD2007",
+  "consumer_type": "order",
+  "processing_details": {
+    "status": "validated",
+    "user_id": "CUST202",
+    "product_id": "Phone Case",
+    "quantity": 2,
+    "total_amount": 19.99,
+    "processed_at": "2025-10-10T18:37:42.721003",
+    "next_step": "inventory_check"
+  }
+}

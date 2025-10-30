@@ -1,0 +1,15 @@
+{
+  "event_type": "order_processed",
+  "timestamp": "2025-10-10T18:17:59.538478",
+  "order_id": "ORD999",
+  "consumer_type": "order",
+  "processing_details": {
+    "status": "validated",
+    "user_id": "CUST999",
+    "product_id": "Gaming Chair",
+    "quantity": 1,
+    "total_amount": 250.0,
+    "processed_at": "2025-10-10T18:17:59.538337",
+    "next_step": "inventory_check"
+  }
+}

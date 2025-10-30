@@ -1,0 +1,15 @@
+{
+  "event_type": "order_processed",
+  "timestamp": "2025-10-10T18:18:36.082991",
+  "order_id": "ORD2010",
+  "consumer_type": "order",
+  "processing_details": {
+    "status": "validated",
+    "user_id": "CUST207ORD3001",
+    "product_id": "External SSD",
+    "quantity": 1,
+    "total_amount": 129.99,
+    "processed_at": "2025-10-10T18:18:36.082889",
+    "next_step": "inventory_check"
+  }
+}

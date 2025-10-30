@@ -1,0 +1,15 @@
+{
+  "event_type": "order_processed",
+  "timestamp": "2025-10-10T18:37:37.635963",
+  "order_id": "ORD2002",
+  "consumer_type": "order",
+  "processing_details": {
+    "status": "validated",
+    "user_id": "CUST202",
+    "product_id": "Tablet",
+    "quantity": 2,
+    "total_amount": 349.99,
+    "processed_at": "2025-10-10T18:37:37.635760",
+    "next_step": "inventory_check"
+  }
+}

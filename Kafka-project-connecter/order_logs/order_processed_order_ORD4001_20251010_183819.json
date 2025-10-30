@@ -1,0 +1,15 @@
+{
+  "event_type": "order_processed",
+  "timestamp": "2025-10-10T18:38:19.423248",
+  "order_id": "ORD4001",
+  "consumer_type": "order",
+  "processing_details": {
+    "status": "validated",
+    "user_id": "CUST401",
+    "product_id": "Gaming Chair Pro",
+    "quantity": 1,
+    "total_amount": 299.95,
+    "processed_at": "2025-10-10T18:38:19.422897",
+    "next_step": "inventory_check"
+  }
+}

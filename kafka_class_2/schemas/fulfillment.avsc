@@ -1,0 +1,92 @@
+{
+  "namespace": "com.ecommerce.avro",
+  "type": "record",
+  "name": "FulfillmentRequest", 
+  "doc": "Fulfillment and shipping request message schema",
+  "fields": [
+    {
+      "name": "order_id",
+      "type": "string",
+      "doc": "Reference to the order"
+    },
+    {
+      "name": "user_id",
+      "type": "string",
+      "doc": "Customer user identifier" 
+    },
+    {
+      "name": "product_id",
+      "type": "string",
+      "doc": "Product to fulfill"
+    },
+    {
+      "name": "quantity",
+      "type": "int",
+      "doc": "Quantity to ship"
+    },
+    {
+      "name": "total_amount",
+      "type": "double",
+      "doc": "Order total amount"
+    },
+    {
+      "name": "fulfillment_status",
+      "type": {
+        "type": "enum",
+        "name": "FulfillmentStatus",
+        "symbols": ["pending", "processing", "packed", "shipped", "delivered", "returned"]
+      },
+      "default": "pending",
+      "doc": "Current fulfillment status"
+    },
+    {
+      "name": "tracking_number",
+      "type": ["null", "string"],
+      "default": null,
+      "doc": "Shipping tracking number"
+    },
+    {
+      "name": "shipping_provider",
+      "type": ["null", {
+        "type": "enum",
+        "name": "ShippingProvider",
+        "symbols": ["FedEx", "UPS", "DHL", "USPS", "Local"]
+      }],
+      "default": null,
+      "doc": "Shipping provider"
+    },
+    {
+      "name": "shipping_method",
+      "type": ["null", {
+        "type": "enum", 
+        "name": "ShippingMethod",
+        "symbols": ["Standard", "Express", "Overnight", "Same_Day"]
+      }],
+      "default": null,
+      "doc": "Shipping method"
+    },
+    {
+      "name": "estimated_delivery",
+      "type": ["null", "string"],
+      "default": null,
+      "doc": "Estimated delivery date (YYYY-MM-DD format)"
+    },
+    {
+      "name": "shipped_at",
+      "type": ["null", "string"],
+      "default": null,
+      "doc": "ISO 8601 timestamp when item was shipped"
+    },
+    {
+      "name": "shipping_address",
+      "type": ["null", "string"],
+      "default": null,
+      "doc": "Shipping address"
+    },
+    {
+      "name": "status",
+      "type": "string",
+      "doc": "Overall order status"
+    }
+  ]
+}

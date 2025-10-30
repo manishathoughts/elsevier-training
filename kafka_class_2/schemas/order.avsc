@@ -1,0 +1,77 @@
+{
+  "namespace": "com.ecommerce.avro",
+  "type": "record",
+  "name": "Order",
+  "doc": "E-commerce order message schema with validation constraints",
+  "fields": [
+    {
+      "name": "order_id",
+      "type": "string",
+      "doc": "Unique order identifier"
+    },
+    {
+      "name": "user_id", 
+      "type": "string",
+      "doc": "Customer user identifier"
+    },
+    {
+      "name": "product_id",
+      "type": "string", 
+      "doc": "Product identifier"
+    },
+    {
+      "name": "quantity",
+      "type": "int",
+      "doc": "Quantity ordered - must be positive integer"
+    },
+    {
+      "name": "price_per_unit",
+      "type": "double",
+      "doc": "Price per unit - must be positive number"
+    },
+    {
+      "name": "total_amount",
+      "type": "double",
+      "doc": "Total order amount"
+    },
+    {
+      "name": "status",
+      "type": {
+        "type": "enum",
+        "name": "OrderStatus",
+        "symbols": ["pending", "validated", "inventory_confirmed", "payment_confirmed", "shipped", "delivered", "cancelled", "failed"]
+      },
+      "default": "pending",
+      "doc": "Current order status"
+    },
+    {
+      "name": "created_at",
+      "type": "string",
+      "doc": "ISO 8601 timestamp when order was created"
+    },
+    {
+      "name": "processed_at",
+      "type": ["null", "string"],
+      "default": null,
+      "doc": "ISO 8601 timestamp when order was processed"
+    },
+    {
+      "name": "customer_email",
+      "type": ["null", "string"],
+      "default": null,
+      "doc": "Customer email address"
+    },
+    {
+      "name": "shipping_address",
+      "type": ["null", "string"],
+      "default": null,
+      "doc": "Shipping address"
+    },
+    {
+      "name": "source",
+      "type": ["null", "string"],
+      "default": null,
+      "doc": "Source of the order (web, mobile, api, etc.)"
+    }
+  ]
+}

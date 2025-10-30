@@ -1,0 +1,75 @@
+{
+  "type": "record",
+  "name": "FraudAlert",
+  "namespace": "com.elsevier.fraud",
+  "doc": "Schema for fraud detection alerts",
+  "fields": [
+    {
+      "name": "alert_id",
+      "type": "string",
+      "doc": "Unique identifier for the alert"
+    },
+    {
+      "name": "transaction_id",
+      "type": "string",
+      "doc": "ID of the flagged transaction"
+    },
+    {
+      "name": "user_id",
+      "type": "string",
+      "doc": "Customer/user identifier"
+    },
+    {
+      "name": "amount",
+      "type": "double",
+      "doc": "Transaction amount"
+    },
+    {
+      "name": "fraud_score",
+      "type": "double",
+      "doc": "Calculated fraud score (0.0 to 1.0)"
+    },
+    {
+      "name": "triggered_rules",
+      "type": {
+        "type": "array",
+        "items": "string"
+      },
+      "doc": "List of fraud rules that were triggered"
+    },
+    {
+      "name": "timestamp",
+      "type": {
+        "type": "long",
+        "logicalType": "timestamp-millis"
+      },
+      "doc": "Alert timestamp in milliseconds since epoch"
+    },
+    {
+      "name": "severity",
+      "type": {
+        "type": "enum",
+        "name": "AlertSeverity",
+        "symbols": ["low", "medium", "high", "critical"]
+      },
+      "doc": "Alert severity level"
+    },
+    {
+      "name": "transaction_data",
+      "type": "string",
+      "doc": "JSON-encoded transaction data for reference"
+    },
+    {
+      "name": "partition_id",
+      "type": "int",
+      "doc": "Kafka partition ID where the transaction was processed",
+      "default": -1
+    },
+    {
+      "name": "offset_id",
+      "type": "long",
+      "doc": "Kafka message offset ID for tracking message position",
+      "default": -1
+    }
+  ]
+}

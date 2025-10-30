@@ -1,0 +1,15 @@
+{
+  "event_type": "order_processed",
+  "timestamp": "2025-10-10T18:38:17.378846",
+  "order_id": "ORD3009",
+  "consumer_type": "order",
+  "processing_details": {
+    "status": "validated",
+    "user_id": "CUST309",
+    "product_id": "Bluetooth Headset",
+    "quantity": 1,
+    "total_amount": 119.99,
+    "processed_at": "2025-10-10T18:38:17.378681",
+    "next_step": "inventory_check"
+  }
+}

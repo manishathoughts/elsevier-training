@@ -1,0 +1,15 @@
+{
+  "event_type": "order_processed",
+  "timestamp": "2025-10-10T18:37:29.503978",
+  "order_id": "ORD777",
+  "consumer_type": "order",
+  "processing_details": {
+    "status": "validated",
+    "user_id": "CUST777",
+    "product_id": "Smart Watch",
+    "quantity": 1,
+    "total_amount": 199.99,
+    "processed_at": "2025-10-10T18:37:29.503900",
+    "next_step": "inventory_check"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "type": "record",
+  "name": "FraudTransaction",
+  "namespace": "com.elsevier.fraud",
+  "doc": "Schema for fraud detection transactions - Version 1",
+  "fields": [
+    {
+      "name": "transaction_id",
+      "type": "string",
+      "doc": "Unique identifier for the transaction"
+    },
+    {
+      "name": "user_id",
+      "type": "string",
+      "doc": "Customer/user identifier"
+    },
+    {
+      "name": "card_number",
+      "type": "string",
+      "doc": "Masked credit card number (e.g., ****-****-****-1234)"
+    },
+    {
+      "name": "amount",
+      "type": "double",
+      "doc": "Transaction amount in USD"
+    },
+    {
+      "name": "currency",
+      "type": "string",
+      "default": "USD",
+      "doc": "Transaction currency"
+    },
+    {
+      "name": "merchant_id",
+      "type": "string",
+      "doc": "Merchant identifier"
+    },
+    {
+      "name": "merchant_name",
+      "type": "string",
+      "doc": "Merchant display name"
+    },
+    {
+      "name": "merchant_category",
+      "type": "string",
+      "doc": "Merchant category code (MCC)"
+    },
+    {
+      "name": "location",
+      "type": {
+        "type": "record",
+        "name": "Location",
+        "fields": [
+          {"name": "country", "type": "string"},
+          {"name": "state", "type": "string"},
+          {"name": "city", "type": "string"},
+          {"name": "zip_code", "type": "string"},
+          {"name": "latitude", "type": ["null", "double"], "default": null},
+          {"name": "longitude", "type": ["null", "double"], "default": null}
+        ]
+      },
+      "doc": "Transaction location information"
+    },
+    {
+      "name": "timestamp",
+      "type": {
+        "type": "long",
+        "logicalType": "timestamp-millis"
+      },
+      "doc": "Transaction timestamp in milliseconds since epoch"
+    },
+    {
+      "name": "transaction_type",
+      "type": {
+        "type": "enum",
+        "name": "TransactionType",
+        "symbols": ["PURCHASE", "WITHDRAWAL", "REFUND", "TRANSFER"]
+      },
+      "doc": "Type of transaction"
+    },
+    {
+      "name": "channel",
+      "type": {
+        "type": "enum",
+        "name": "Channel",
+        "symbols": ["ONLINE", "POS", "ATM", "MOBILE"]
+      },
+      "doc": "Transaction channel"
+    }
+  ]
+}

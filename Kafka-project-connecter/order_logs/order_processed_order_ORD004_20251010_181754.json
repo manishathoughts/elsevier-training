@@ -1,0 +1,15 @@
+{
+  "event_type": "order_processed",
+  "timestamp": "2025-10-10T18:17:54.474733",
+  "order_id": "ORD004",
+  "consumer_type": "order",
+  "processing_details": {
+    "status": "validated",
+    "user_id": "CUST101",
+    "product_id": "Monitor",
+    "quantity": 1,
+    "total_amount": 299.99,
+    "processed_at": "2025-10-10T18:17:54.474674",
+    "next_step": "inventory_check"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "type": "record",
+  "name": "Order",
+  "namespace": "com.elsevier.kafka",
+  "fields": [
+    {
+      "name": "order_id",
+      "type": "string",
+      "doc": "Unique order identifier"
+    },
+    {
+      "name": "customer_id",
+      "type": "int",
+      "doc": "Customer identifier"
+    },
+    {
+      "name": "items",
+      "type": {
+        "type": "array",
+        "items": {
+          "type": "record",
+          "name": "OrderItem",
+          "fields": [
+            {
+              "name": "product_id",
+              "type": "string",
+              "doc": "Product identifier"
+            },
+            {
+              "name": "quantity",
+              "type": "int",
+              "doc": "Quantity of the product"
+            },
+            {
+              "name": "price",
+              "type": "double",
+              "doc": "Price per unit"
+            }
+          ]
+        }
+      },
+      "doc": "Array of order items"
+    },
+    {
+      "name": "total_amount",
+      "type": "double",
+      "doc": "Total order amount"
+    },
+    {
+      "name": "status",
+      "type": {
+        "type": "enum",
+        "name": "OrderStatus",
+        "symbols": ["PENDING", "CONFIRMED", "SHIPPED", "DELIVERED", "CANCELLED"]
+      },
+      "doc": "Order status"
+    },
+    {
+      "name": "created_at",
+      "type": "long",
+      "doc": "Timestamp when order was created (epoch milliseconds)"
+    }
+  ]
+}

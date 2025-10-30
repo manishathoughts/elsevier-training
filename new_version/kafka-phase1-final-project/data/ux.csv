@@ -1,0 +1,21 @@
+timestamp,session_id,user_id,page_url,action,element_id,load_time_ms,error_message,browser,device_type
+2025-10-13T16:00:46.420488,7c7098b5-88df-4a9f-abf0-0b4a74245c81,user_000626,https://finserve.com/help,page_view,,1489,,Edge,mobile
+2025-10-13T16:07:42.492974,999350aa-585b-4d66-aa13-bac9d1331d1f,user_000183,https://finserve.com/settings,error,,,Page not found,Opera,mobile
+2025-10-13T16:32:01.272330,083bc44f-f6ab-4a9f-bf5d-628af55e2125,user_000837,https://finserve.com/api/data,click,btn-submit,164,,Chrome,tablet
+2025-10-13T17:40:17.366997,cb9342f9-f63a-4e6b-b1df-7b189211d3f9,user_000639,https://finserve.com/login,form_submit,link-home,309,,Safari,tablet
+2025-10-13T20:45:03.342763,1008380e-4f42-4bb2-b26a-07cd74ce2037,user_000167,https://finserve.com/category/electronics,form_submit,input-search,62,,Firefox,tablet
+2025-10-13T22:09:18.789851,0cd52bda-ad07-4af8-b41d-134df4fc50a9,user_000072,https://finserve.com/category/electronics,page_view,,1018,,Opera,mobile
+2025-10-13T22:46:21.087228,71b0cb67-15b5-4560-a50d-898488a4d8d1,user_000363,https://finserve.com/payment,search,,258,,Opera,tablet
+2025-10-13T22:47:33.124500,f24efa8d-cca7-478f-adc3-3822910d86e9,user_000650,https://finserve.com/help,click,link-home,483,,Chrome,desktop
+2025-10-14T02:01:26.349047,85926732-45a2-4c57-92e7-9c00e7b05772,user_000900,https://finserve.com/home,page_view,,1333,,Safari,tablet
+2025-10-14T03:13:06.192421,1008380e-4f42-4bb2-b26a-07cd74ce2037,user_000686,https://finserve.com/help,form_submit,link-home,131,,Chrome,mobile
+2025-10-14T03:42:35.135964,1befd11f-8007-4c64-b9d5-cbcb4b94dfa0,user_000621,https://finserve.com/category/books,page_view,,589,,Edge,desktop
+2025-10-14T05:40:28.627866,553b6545-87fb-4445-b30c-263810dd30d0,user_000006,https://finserve.com/contact,search,,104,,Edge,desktop
+2025-10-14T05:59:33.714057,5fe2b5bf-4e8c-45d6-abbd-59f8da5c92ad,user_000568,https://finserve.com/home,click,input-search,396,,Firefox,tablet
+2025-10-14T06:41:42.960183,e854031d-f0b5-4c87-bca0-24c55144949e,user_000968,https://finserve.com/contact,search,,329,,Chrome,mobile
+2025-10-14T07:13:20.080476,b0d89a45-81eb-496f-a98c-41358e3ca73b,user_000813,https://finserve.com/contact,form_submit,btn-submit,387,,Chrome,mobile
+2025-10-14T09:53:27.068131,fb5d3da5-4545-428f-a147-69668b1db486,user_000096,https://finserve.com/payment,form_submit,link-home,165,,Firefox,desktop
+2025-10-14T10:03:12.342565,85b7a035-c3d4-4800-9b9b-c68942d8e17c,user_000737,https://finserve.com/search,scroll,,150,,Safari,mobile
+2025-10-14T11:50:38.687598,da1e97d0-dfca-4335-a667-6a38ba9b142f,user_000001,https://finserve.com/login,page_view,,1442,,Edge,mobile
+2025-10-14T12:19:55.951394,553b6545-87fb-4445-b30c-263810dd30d0,user_000043,https://finserve.com/login,search,,457,,Chrome,mobile
+2025-10-14T14:13:01.816181,ed8cf486-5bc1-48cb-b116-9890b7dfc264,user_000004,https://finserve.com/login,page_view,,530,,Opera,tablet

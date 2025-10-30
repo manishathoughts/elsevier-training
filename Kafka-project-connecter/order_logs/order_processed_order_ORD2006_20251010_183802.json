@@ -1,0 +1,15 @@
+{
+  "event_type": "order_processed",
+  "timestamp": "2025-10-10T18:38:02.080754",
+  "order_id": "ORD2006",
+  "consumer_type": "order",
+  "processing_details": {
+    "status": "validated",
+    "user_id": "CUST205",
+    "product_id": "Bluetooth Speaker",
+    "quantity": 1,
+    "total_amount": 79.99,
+    "processed_at": "2025-10-10T18:38:02.080669",
+    "next_step": "inventory_check"
+  }
+}

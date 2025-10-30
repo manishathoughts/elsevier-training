@@ -1,0 +1,73 @@
+{
+  "namespace": "com.ecommerce.avro",
+  "type": "record",
+  "name": "Notification",
+  "doc": "System notification message schema",
+  "fields": [
+    {
+      "name": "notification_id",
+      "type": "string",
+      "doc": "Unique notification identifier"
+    },
+    {
+      "name": "type",
+      "type": {
+        "type": "enum",
+        "name": "NotificationType",
+        "symbols": ["order_update", "inventory_update", "payment_update", "shipping_update", "general"]
+      },
+      "doc": "Type of notification"
+    },
+    {
+      "name": "user_id",
+      "type": "string",
+      "doc": "Target user for the notification"
+    },
+    {
+      "name": "order_id",
+      "type": ["null", "string"],
+      "default": null,
+      "doc": "Related order ID if applicable"
+    },
+    {
+      "name": "message",
+      "type": "string",
+      "doc": "Notification message content"
+    },
+    {
+      "name": "status",
+      "type": {
+        "type": "enum",
+        "name": "NotificationStatus",
+        "symbols": ["info", "success", "warning", "error"]
+      },
+      "default": "info",
+      "doc": "Notification status/severity level"
+    },
+    {
+      "name": "timestamp",
+      "type": "string",
+      "doc": "ISO 8601 timestamp when notification was created"
+    },
+    {
+      "name": "channel",
+      "type": ["null", {
+        "type": "enum",
+        "name": "NotificationChannel",
+        "symbols": ["email", "sms", "push", "in_app", "webhook"]
+      }],
+      "default": null,
+      "doc": "Notification delivery channel"
+    },
+    {
+      "name": "priority",
+      "type": {
+        "type": "enum",
+        "name": "NotificationPriority", 
+        "symbols": ["low", "medium", "high", "urgent"]
+      },
+      "default": "medium",
+      "doc": "Notification priority level"
+    }
+  ]
+}

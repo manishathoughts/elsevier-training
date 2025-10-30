@@ -1,0 +1,15 @@
+{
+  "event_type": "order_processed",
+  "timestamp": "2025-10-10T18:17:56.500174",
+  "order_id": "ORD489",
+  "consumer_type": "order",
+  "processing_details": {
+    "status": "validated",
+    "user_id": "CUST103",
+    "product_id": "Charger",
+    "quantity": 2,
+    "total_amount": 105.99,
+    "processed_at": "2025-10-10T18:17:56.500086",
+    "next_step": "inventory_check"
+  }
+}

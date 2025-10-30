@@ -1,0 +1,76 @@
+{
+  "namespace": "com.ecommerce.avro",
+  "type": "record", 
+  "name": "PaymentRequest",
+  "doc": "Payment processing request message schema",
+  "fields": [
+    {
+      "name": "order_id",
+      "type": "string",
+      "doc": "Reference to the order"
+    },
+    {
+      "name": "user_id",
+      "type": "string", 
+      "doc": "Customer user identifier"
+    },
+    {
+      "name": "product_id",
+      "type": "string",
+      "doc": "Product being purchased"
+    },
+    {
+      "name": "quantity",
+      "type": "int",
+      "doc": "Quantity being purchased"
+    },
+    {
+      "name": "total_amount",
+      "type": "double",
+      "doc": "Total payment amount - must be positive"
+    },
+    {
+      "name": "payment_status",
+      "type": {
+        "type": "enum",
+        "name": "PaymentStatus", 
+        "symbols": ["pending", "processing", "completed", "failed", "refunded"]
+      },
+      "default": "pending",
+      "doc": "Current payment status"
+    },
+    {
+      "name": "transaction_id",
+      "type": ["null", "string"],
+      "default": null,
+      "doc": "Payment transaction identifier"
+    },
+    {
+      "name": "payment_method",
+      "type": ["null", {
+        "type": "enum",
+        "name": "PaymentMethod",
+        "symbols": ["credit_card", "debit_card", "paypal", "bank_transfer", "cash"]
+      }],
+      "default": null,
+      "doc": "Payment method used"
+    },
+    {
+      "name": "payment_processed_at",
+      "type": ["null", "string"],
+      "default": null,
+      "doc": "ISO 8601 timestamp when payment was processed"
+    },
+    {
+      "name": "failure_reason",
+      "type": ["null", "string"],
+      "default": null,
+      "doc": "Reason for payment failure if applicable"
+    },
+    {
+      "name": "status",
+      "type": "string",
+      "doc": "Overall order status"
+    }
+  ]
+}

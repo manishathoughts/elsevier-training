@@ -1,0 +1,15 @@
+{
+  "event_type": "order_processed",
+  "timestamp": "2025-10-10T18:37:07.677147",
+  "order_id": "ORD3001",
+  "consumer_type": "order",
+  "processing_details": {
+    "status": "validated",
+    "user_id": "CUST301",
+    "product_id": "Gaming Laptop",
+    "quantity": 1,
+    "total_amount": 1599.99,
+    "processed_at": "2025-10-10T18:37:07.676928",
+    "next_step": "inventory_check"
+  }
+}

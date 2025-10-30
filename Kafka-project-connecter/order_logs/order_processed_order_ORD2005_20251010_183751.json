@@ -1,0 +1,15 @@
+{
+  "event_type": "order_processed",
+  "timestamp": "2025-10-10T18:37:51.882893",
+  "order_id": "ORD2005",
+  "consumer_type": "order",
+  "processing_details": {
+    "status": "validated",
+    "user_id": "CUST204",
+    "product_id": "USB Cable",
+    "quantity": 5,
+    "total_amount": 12.99,
+    "processed_at": "2025-10-10T18:37:51.882728",
+    "next_step": "inventory_check"
+  }
+}

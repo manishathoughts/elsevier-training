@@ -1,0 +1,15 @@
+{
+  "event_type": "order_processed",
+  "timestamp": "2025-10-10T18:37:35.594072",
+  "order_id": "ORD8",
+  "consumer_type": "order",
+  "processing_details": {
+    "status": "validated",
+    "user_id": "CUST888",
+    "product_id": "Webcam",
+    "quantity": 1,
+    "total_amount": 89.99,
+    "processed_at": "2025-10-10T18:37:35.593870",
+    "next_step": "inventory_check"
+  }
+}

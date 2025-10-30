@@ -1,0 +1,15 @@
+{
+  "event_type": "order_processed",
+  "timestamp": "2025-10-10T18:36:38.097377",
+  "order_id": "ORD2004",
+  "consumer_type": "order",
+  "processing_details": {
+    "status": "validated",
+    "user_id": "CUST201",
+    "product_id": "Power Bank",
+    "quantity": 3,
+    "total_amount": 29.99,
+    "processed_at": "2025-10-10T18:36:38.096734",
+    "next_step": "inventory_check"
+  }
+}

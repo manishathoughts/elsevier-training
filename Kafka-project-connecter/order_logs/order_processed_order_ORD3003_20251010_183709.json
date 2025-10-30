@@ -1,0 +1,15 @@
+{
+  "event_type": "order_processed",
+  "timestamp": "2025-10-10T18:37:09.718330",
+  "order_id": "ORD3003",
+  "consumer_type": "order",
+  "processing_details": {
+    "status": "validated",
+    "user_id": "CUST303",
+    "product_id": "Gaming Mouse",
+    "quantity": 2,
+    "total_amount": 45.5,
+    "processed_at": "2025-10-10T18:37:09.718097",
+    "next_step": "inventory_check"
+  }
+}

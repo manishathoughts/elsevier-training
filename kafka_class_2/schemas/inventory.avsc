@@ -1,0 +1,71 @@
+{
+  "namespace": "com.ecommerce.avro",
+  "type": "record",
+  "name": "InventoryRequest",
+  "doc": "Inventory check request message schema",
+  "fields": [
+    {
+      "name": "order_id",
+      "type": "string",
+      "doc": "Reference to the order"
+    },
+    {
+      "name": "user_id",
+      "type": "string",
+      "doc": "Customer user identifier"
+    },
+    {
+      "name": "product_id",
+      "type": "string",
+      "doc": "Product to check inventory for"
+    },
+    {
+      "name": "quantity",
+      "type": "int",
+      "doc": "Requested quantity - must be positive"
+    },
+    {
+      "name": "inventory_status",
+      "type": {
+        "type": "enum", 
+        "name": "InventoryStatus",
+        "symbols": ["pending", "reserved", "insufficient", "product_not_found"]
+      },
+      "default": "pending",
+      "doc": "Current inventory check status"
+    },
+    {
+      "name": "available_quantity",
+      "type": ["null", "int"],
+      "default": null,
+      "doc": "Available quantity in stock"
+    },
+    {
+      "name": "reserved_quantity",
+      "type": ["null", "int"], 
+      "default": null,
+      "doc": "Quantity reserved for this order"
+    },
+    {
+      "name": "inventory_check_at",
+      "type": ["null", "string"],
+      "default": null,
+      "doc": "ISO 8601 timestamp when inventory was checked"
+    },
+    {
+      "name": "price_per_unit",
+      "type": "double",
+      "doc": "Price per unit"
+    },
+    {
+      "name": "total_amount",
+      "type": "double",
+      "doc": "Total amount for this quantity"
+    },
+    {
+      "name": "status",
+      "type": "string",
+      "doc": "Overall order status"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "event_type": "order_processed",
+  "timestamp": "2025-10-10T18:37:11.765922",
+  "order_id": "ORD3005",
+  "consumer_type": "order",
+  "processing_details": {
+    "status": "validated",
+    "user_id": "CUST305",
+    "product_id": "Webcam HD",
+    "quantity": 1,
+    "total_amount": 69.99,
+    "processed_at": "2025-10-10T18:37:11.765712",
+    "next_step": "inventory_check"
+  }
+}

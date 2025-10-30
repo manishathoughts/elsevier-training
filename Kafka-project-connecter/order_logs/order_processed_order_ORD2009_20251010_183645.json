@@ -1,0 +1,15 @@
+{
+  "event_type": "order_processed",
+  "timestamp": "2025-10-10T18:36:45.243546",
+  "order_id": "ORD2009",
+  "consumer_type": "order",
+  "processing_details": {
+    "status": "validated",
+    "user_id": "CUST306",
+    "product_id": "Wireless Charger",
+    "quantity": 1,
+    "total_amount": 39.99,
+    "processed_at": "2025-10-10T18:36:45.243325",
+    "next_step": "inventory_check"
+  }
+}

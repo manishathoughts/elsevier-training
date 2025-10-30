@@ -1,0 +1,21 @@
+timestamp,transaction_id,user_id,amount,currency,payment_method,merchant_id,status,gateway_response,error_code,processing_time_ms
+2025-10-13T15:27:45.851370,txn_e70119b39e37,user_000637,1659.35,USD,credit_card,merchant_023,pending,,,2201
+2025-10-13T18:41:18.423868,txn_c9370db254f7,user_000668,972.1,INR,paypal,merchant_011,completed,Transaction approved,,2471
+2025-10-13T22:05:57.570271,txn_a92889280b5e,user_000550,45.08,USD,credit_card,merchant_005,completed,Transaction approved,,2754
+2025-10-13T22:54:22.277474,txn_5adb022a7e8c,user_000411,101.94,USD,bank_transfer,merchant_030,completed,Transaction approved,,2776
+2025-10-13T23:27:32.441497,txn_84b13b76c098,user_000928,36.39,EUR,credit_card,merchant_032,completed,Transaction approved,,1041
+2025-10-14T00:37:04.585004,txn_91a56116d244,user_000686,456.21,GBP,credit_card,merchant_021,pending,,,794
+2025-10-14T00:50:19.176757,txn_f7c01dcaaea7,user_000657,32.88,USD,credit_card,merchant_047,pending,,,2357
+2025-10-14T04:20:22.292229,txn_5f0b6f9c7625,user_000852,316.78,EUR,credit_card,merchant_047,completed,Transaction approved,,783
+2025-10-14T04:34:39.669653,txn_62235aaa8ca4,user_000162,56.61,USD,wallet,merchant_042,completed,Transaction approved,,2771
+2025-10-14T04:44:15.170373,txn_f7f50f38afbd,user_000166,78.97,EUR,credit_card,merchant_021,completed,Transaction approved,,958
+2025-10-14T05:01:04.995657,txn_aecd167378ea,user_000480,97.25,INR,credit_card,merchant_047,completed,Transaction approved,,2699
+2025-10-14T05:49:28.496533,txn_62c7eff0447b,user_000965,635.07,EUR,debit_card,merchant_038,completed,Transaction approved,,1795
+2025-10-14T06:05:28.860533,txn_cd35029b7a5c,user_000885,985.75,USD,debit_card,merchant_022,failed,Transaction declined: INSUFFICIENT_FUNDS,INSUFFICIENT_FUNDS,323
+2025-10-14T07:33:42.497705,txn_a2c180cacb5a,user_000254,37.12,EUR,credit_card,merchant_015,completed,Transaction approved,,741
+2025-10-14T08:50:33.533139,txn_c4c8c16d854a,user_000195,97.03,EUR,debit_card,merchant_048,completed,Transaction approved,,705
+2025-10-14T09:20:58.169798,txn_b550d86d4b6a,user_000183,15.11,EUR,paypal,merchant_033,completed,Transaction approved,,1126
+2025-10-14T10:31:08.173858,txn_74ba0cae0143,user_000129,50.15,EUR,credit_card,merchant_039,completed,Transaction approved,,1367
+2025-10-14T10:45:32.162775,txn_648605932181,user_000748,72.73,USD,debit_card,merchant_024,completed,Transaction approved,,2619
+2025-10-14T11:54:52.975024,txn_dd582d076f79,user_000485,49.93,EUR,credit_card,merchant_043,completed,Transaction approved,,2234
+2025-10-14T12:23:34.870771,txn_585621c229c2,user_000515,151.19,EUR,bank_transfer,merchant_005,completed,Transaction approved,,1463

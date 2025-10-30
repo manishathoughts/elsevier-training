@@ -1,0 +1,6 @@
+# Kafka Python clients
+kafka-python>=2.0.0
+confluent-kafka>=2.3.0
+
+# Utilities  
+requests>=2.31.0

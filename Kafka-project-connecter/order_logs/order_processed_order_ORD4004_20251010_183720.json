@@ -1,0 +1,15 @@
+{
+  "event_type": "order_processed",
+  "timestamp": "2025-10-10T18:37:20.941551",
+  "order_id": "ORD4004",
+  "consumer_type": "order",
+  "processing_details": {
+    "status": "validated",
+    "user_id": "CUST404",
+    "product_id": "SSD Drive 1TB",
+    "quantity": 2,
+    "total_amount": 199.99,
+    "processed_at": "2025-10-10T18:37:20.941330",
+    "next_step": "inventory_check"
+  }
+}
